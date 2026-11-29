@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0048·9BDBDF95 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # Quantum-Eternal-Archive
+
+> **House Tracker Mark — HT·CODE·0048·9BDBDF95**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 This CONTRIBUTING.md file sets comprehensive guidelines for contributing to the ScrollVerse Sovereignty Infrastructure. It is created to align contributors with the vision, values,  technical standards set by creator, Supreme King Chais The Great ∞. The file also emphasizes spiritual foundation of the project, invoking divine guidance  stewardship.
 
 ---
